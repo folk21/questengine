@@ -1,0 +1,118 @@
+Session: demo. Type 'quit' to save and exit.
+
+The Forgotten Citadel | Turn 0 | ACTIVE
+A dying torch lights an old chest, an iron gate and a narrow passage.
+HP: 80/100 | Inventory: lockpick, torch
+  1. Inspect chest
+  2. Inspect iron gate
+  3. Pick lock on iron gate
+  4. Go to the library
+
+Your action > 
+You lift the rotten lining of the chest. A rusty key lies beneath it.
+  [inspected] You lift the rotten lining of the chest. A rusty key lies beneath it.
+
+The Forgotten Citadel | Turn 1 | ACTIVE
+A dying torch lights an old chest, an iron gate and a narrow passage.
+HP: 80/100 | Inventory: lockpick, torch
+  1. Inspect iron gate
+  2. Pick lock on iron gate
+  3. Take rusty key
+  4. Go to the library
+
+Your action > 
+You take the rusty key.
+  [item_taken] You take the rusty key.
+
+The Forgotten Citadel | Turn 2 | ACTIVE
+A dying torch lights an old chest, an iron gate and a narrow passage.
+HP: 80/100 | Inventory: lockpick, rusty key, torch
+  1. Inspect iron gate
+  2. Use rusty key on iron gate
+  3. Pick lock on iron gate
+  4. Go to the library
+
+Your action > 
+The iron gate opens.
+  [unlocked] The iron gate opens.
+
+The Forgotten Citadel | Turn 3 | ACTIVE
+A dying torch lights an old chest, an iron gate and a narrow passage.
+HP: 80/100 | Inventory: lockpick, rusty key, torch
+  1. Inspect iron gate
+  2. Go to the library
+  3. Go to the guard hall
+
+Your action > 
+Dusty shelves surround a stone pedestal.
+  [moved] Dusty shelves surround a stone pedestal.
+
+The Forgotten Citadel | Turn 4 | ACTIVE
+Dusty shelves surround a stone pedestal.
+HP: 80/100 | Inventory: lockpick, rusty key, torch
+  1. Inspect pedestal
+  2. Take healing potion
+  3. Go to the cellar
+
+Your action > 
+A silver seal rests beneath a thin layer of dust.
+  [inspected] A silver seal rests beneath a thin layer of dust.
+
+The Forgotten Citadel | Turn 5 | ACTIVE
+Dusty shelves surround a stone pedestal.
+HP: 80/100 | Inventory: lockpick, rusty key, torch
+  1. Take healing potion
+  2. Take silver seal
+  3. Go to the cellar
+
+Your action > 
+You take the silver seal.
+  [item_taken] You take the silver seal.
+
+The Forgotten Citadel | Turn 6 | ACTIVE
+Dusty shelves surround a stone pedestal.
+HP: 80/100 | Inventory: lockpick, rusty key, silver seal, torch
+  1. Take healing potion
+  2. Go to the cellar
+
+Your action > 
+A dying torch lights an old chest, an iron gate and a narrow passage.
+  [moved] A dying torch lights an old chest, an iron gate and a narrow passage.
+
+The Forgotten Citadel | Turn 7 | ACTIVE
+A dying torch lights an old chest, an iron gate and a narrow passage.
+HP: 80/100 | Inventory: lockpick, rusty key, silver seal, torch
+  1. Inspect iron gate
+  2. Go to the library
+  3. Go to the guard hall
+
+Your action > 
+Beyond the gate, moonlight shines through a sealed outer door.
+  [moved] Beyond the gate, moonlight shines through a sealed outer door.
+
+The Forgotten Citadel | Turn 8 | ACTIVE
+Beyond the gate, moonlight shines through a sealed outer door.
+HP: 80/100 | Inventory: lockpick, rusty key, silver seal, torch
+  1. Inspect outer door
+  2. Use silver seal on outer door
+  3. Go to the cellar
+
+Your action > 
+The outer door opens.
+  [unlocked] The outer door opens.
+
+The Forgotten Citadel | Turn 9 | ACTIVE
+Beyond the gate, moonlight shines through a sealed outer door.
+HP: 80/100 | Inventory: lockpick, rusty key, silver seal, torch
+  1. Inspect outer door
+  2. Go to the cellar
+  3. Go to the courtyard
+
+Your action > 
+Cold night air fills your lungs. You are free. You escaped the citadel!
+  [moved] Cold night air fills your lungs. You are free.
+  [game_ended] You escaped the citadel!
+
+The Forgotten Citadel | Turn 10 | WON
+Cold night air fills your lungs. You are free.
+HP: 80/100 | Inventory: lockpick, rusty key, silver seal, torch
